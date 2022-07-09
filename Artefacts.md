@@ -3,17 +3,17 @@
 | Craftable	|No|
 | Stackable	|No|
 | Creative Tab	|Wizard Gear|
-| Item ID	|necromancersdelight:[ring/amulet/charm/head]_[name]|
+| Item ID	|necromancersdelight:[ring/amulet/charm]_[name] (usually...)|
 | First appeared in|	Necromancer's Delight 1.0.0 |
 
 > When exploring a shrine, you may be lucky enough to uncover some kind of ancient magical artefact - an object capable of granting its wearer unique and powerful buffs and special powers.
 
 ~ The Wizard's Handbook
 
-Necromancer's Delight currently adds 15 artefacts. These items can be found [the same way](https://github.com/Electroblob77/Wizardry/wiki/Artefacts#obtaining) you can find default artefacts in Wizardry. For more info about the artefact items of the base mod, refer to [Electroblob's Wiki](https://github.com/Electroblob77/Wizardry/wiki/Artefacts).
+Necromancer's Delight currently adds 15 artefacts. These items can be found [the same way](https://github.com/Electroblob77/Wizardry/wiki/Artefacts#obtaining) you can find default artefacts in Wizardry. For more info about the artefact items, refer to [Electroblob's Wiki](https://github.com/Electroblob77/Wizardry/wiki/Artefacts).
 
 ## List of Artefacts
-There are currently 15 artefacts in Necromancer's Delight 4 rings, 6 amulets and 4 charms and 1 headgear.
+There are currently 14 artefacts in Necromancer's Delight 4 rings, 6 amulets and 4 charms and 1 headgear.
 
 ### Rings
 | Icon | Name | Rarity | Effect description |
@@ -38,7 +38,7 @@ There are currently 15 artefacts in Necromancer's Delight 4 rings, 6 amulets and
 |---|---|---|---|
 | ![](https://raw.githubusercontent.com/WinDanesz/WizardryNecromancersDelight/1.12.2/src/main/resources/assets/necromancersdelight/textures/items/charm_bone_bag.png)        | Bone Bag | Rare | Killing skeletons fills the bag over time. Once filled, the next minion spell conjures an OsVermis too |
 | ![](https://raw.githubusercontent.com/WinDanesz/WizardryNecromancersDelight/1.12.2/src/main/resources/assets/necromancersdelight/textures/items/charm_mummy_minion.png)    | Malevolent Ushabti | Rare | Summoned zombies are mummies |
-| ![](https://raw.githubusercontent.com/WinDanesz/WizardryNecromancersDelight/1.12.2/src/main/resources/assets/necromancersdelight/textures/items/charm_mushroom_minion.png) | Book of Witchcraft | Epic | Mushrooms from the other hand are consumed as reagents to alter summoned creatures |
+| ![](https://raw.githubusercontent.com/WinDanesz/WizardryNecromancersDelight/1.12.2/src/main/resources/assets/necromancersdelight/textures/items/charm_mushroom_minion.png) | Book of Witchcraft | Epic | Mushrooms from the other hand are consumed as reagents to alter summoned creatures <br /> Cordyceps: 30 seconds of Poisonous Spore <br /> Veil Shroom: 30 seconds of Invisibility <br /> Bloodtooth: 30 seconds of Regeneration <br /> Glowshroom: 30 seconds of Speed I and Glowing |
 | ![](https://raw.githubusercontent.com/WinDanesz/WizardryNecromancersDelight/1.12.2/src/main/resources/assets/necromancersdelight/textures/items/charm_scarab.png)          | Cursed Scarab | Epic | Summoned undeads are covered in a locust swarm, protecting them from sunlight |
 
 ### Headgear
