@@ -1,0 +1,1 @@
+[Spells](https://github.com/WinDanesz/WizardryNecromancersDelight/wiki/Spells)
