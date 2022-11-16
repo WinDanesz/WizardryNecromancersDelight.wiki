@@ -12,3 +12,13 @@ A spell added by Necromancer's Delight
 | Metadata | 12 |
 ## Description
 _Consume a special mushroom from the other hand for a short bonus effect._
+
+## Trivia 
+### Mushroom effects
+| Mushroom | Effect |
+| -------- | ------ |
+| Veil Shroom | Minion is invisible |
+| Cordyceps| Minion is poisoned for a short duration, but receives speed and haste |
+| Bloodtooth | Minion has Regeneration I |
+| Glowshroom | Minion is Glowing and has night vision |
+
